@@ -92,6 +92,14 @@ import type { StationTranslation } from "./stations";
  * heading is "Health Benefits" in every language, matching the source
  * site's own wording rather than "Medicinal Properties" like the others.
  *
+ * A seventh fruit, Rambutan, was added on 2026-12-02, appending index 6 to
+ * the same five fields (again empty `fruitItemTags`). Unlike the earlier
+ * fruits, its microsite (rabutan-atf.netlify.app) carries its own text in
+ * all 10 of these languages, so each translation here starts from that
+ * source text, reshaped to this file's existing per-fruit headings and
+ * intro lines and split into shorter sentences in the same naturalized
+ * style. Still not native-speaker-reviewed.
+ *
  * "organic-cultivation" was converted from description/keyPoints/duration
  * to heroTagline/sectionHeadings/sectionBodies/duration on 2026-09-04 in
  * every language, matching the shape change in stations.ts made to carry
@@ -783,7 +791,7 @@ const PLACEHOLDER_TRANSLATIONS: Partial<Record<Exclude<LanguageCode, "en">, Reco
         "ශ්‍රී ලංකාවේ දේශගුණය වෙනත් තැන්වල සුලභ නොවන පලතුරු රැසකට හිතකර වන අතර, ඒවායින් බොහොමයක් තේ සහ අනෙකුත් වතු බෝග අසලම වගා කරනු ලැබේ. මෙහි වගා කරන එකක් වඩාත් සමීපව බැලීමට පහත පලතුරක් තෝරන්න.",
         "සම්පූර්ණ විස්තර බැලීමට පලතුරක් තෝරන්න:",
       ],
-      fruitNames: ["ඩ්‍රැගන් ෆෘට්","අන්නාසි","වේරළු (සිලෝන් ඔලිව්)","පැපොල්","පේර","කමරංගා"],
+      fruitNames: ["ඩ්‍රැගන් ෆෘට්","අන්නාසි","වේරළු (සිලෝන් ඔලිව්)","පැපොල්","පේර","කමරංගා","රඹුටන්"],
       fruitSectionHeadings: [
         ["ඩ්‍රැගන් ෆෘට් ශාකය පිළිබඳ","ලක්ෂණ","භාවිත සහ ප්‍රතිලාභ"],
         ["අන්නාසි ශාකය පිළිබඳ","ලක්ෂණ","භාවිත සහ ප්‍රතිලාභ","අන්නාසි තේ නිෂ්පාදන"],
@@ -791,6 +799,7 @@ const PLACEHOLDER_TRANSLATIONS: Partial<Record<Exclude<LanguageCode, "en">, Reco
         ["පැපොල් ගස පිළිබඳ","ලක්ෂණ","භාවිත සහ ප්‍රතිලාභ"],
         ["පේර ගස පිළිබඳ","ලක්ෂණ","භාවිත සහ ප්‍රතිලාභ"],
         ["කමරංගා ගස පිළිබඳ","ලක්ෂණ","භාවිත සහ ප්‍රතිලාභ"],
+        ["රඹුටන් ගස පිළිබඳ","ලක්ෂණ","භාවිත සහ ප්‍රතිලාභ"],
       ],
       fruitSectionBodies: [
         [
@@ -823,6 +832,11 @@ const PLACEHOLDER_TRANSLATIONS: Partial<Record<Exclude<LanguageCode, "en">, Reco
           "කමරංගා, විද්‍යාත්මකව Averrhoa carambola ලෙස හඳුන්වන, නිවර්තන ගිනිකොනදිග ආසියාවට ආවේණික ගසකි, දැන් වතුයායේද වගා කෙරේ. එය හරහට කැපූ විට පරිපූර්ණ තරු හැඩයක් සාදන එහි සුවිශේෂී කොරවල් සඳහා නම් කර ඇත. සම ඇතුළුව සම්පූර්ණ ඵලයම අනුභවයට සුදුසු වන අතර, ඇඹුල් සිට මිහිරි දක්වා රසයක් සහිත කැළතෙන වයනයක් ලබා දෙයි.",
           "ගස පිළිබඳ කෙටි විස්තරයක්:",
           "කමරංගා හි වටිනාකම එහි සුවිශේෂී හැඩයට වඩා බොහෝ දුරට විහිදේ:",
+        ],
+        [
+          "රඹුටන්, විද්‍යාත්මකව Nephelium lappaceum ලෙස හඳුන්වන, Sapindaceae පවුලට අයත් මධ්‍යම ප්‍රමාණයේ නිවර්තන ගසකි. අග්නිදිග ආසියාවට ආවේණික වන මෙය දැන් වතුයායේද වගා කෙරේ. ලයිචි, ලෝන්ගන්, පුලසන් සහ මාමොන්සීලෝ වැනි ආහාරයට ගත හැකි නිවර්තන පලතුරු කිහිපයකට එය සමීපව සම්බන්ධ වේ. 'රඹුටන්' යන නම පැමිණෙන්නේ 'හිසකෙස්' යන අරුත ඇති 'rambut' නම් මැලේ-ඉන්දුනීසියානු වචනයෙනි. ඵලය වසා ඇති කෙස් වැනි කටු නිසා මෙම නම ලැබී ඇත. හොඳින් බෙදී ගිය වර්ෂාපතනයක් සහිත උණුසුම්, තෙතමනය සහිත දේශගුණයක මෙම ගස හොඳින් වැඩේ.",
+          "ගස පිළිබඳ කෙටි විස්තරයක්:",
+          "රඹුටන් හි වටිනාකම එහි කැපී පෙනෙන රෝම සහිත ලෙල්ලට වඩා බොහෝ දුරට විහිදේ:",
         ],
       ],
       fruitItemHeadings: [
@@ -857,6 +871,11 @@ const PLACEHOLDER_TRANSLATIONS: Partial<Record<Exclude<LanguageCode, "en">, Reco
           ["උස","කොළ","මල්","ඵලය","වාසස්ථානය"],
           ["ආහාර පිසීමේ භාවිතය","සෞඛ්‍ය ප්‍රතිලාභ","පාරිසරික වැදගත්කම"],
         ],
+        [
+          [],
+          ["උස","කොළ","මල්","ඵලය","වාසස්ථානය"],
+          ["ආහාර පිසීමේ භාවිතය","ඖෂධීය ගුණාංග","පාරිසරික වැදගත්කම"],
+        ],
       ],
       fruitItemBodies: [
         [
@@ -889,6 +908,11 @@ const PLACEHOLDER_TRANSLATIONS: Partial<Record<Exclude<LanguageCode, "en">, Reco
           ["මීටර් 5 සිට 12 දක්වා උසැති වේ.","සංයුක්ත කොළ, සෙන්ටිමීටර් 15 සිට 30 දක්වා දිග, සංවේදී පත්‍රිකා සහිතව.","පොකුරු වශයෙන් හටගන්නා කුඩා, සීනි-මල් හැඩැති, රෝස සිට දම් පැහැති මල්.","මුහුකුරා ගිය විට කහ පැහැයට හැරෙන, සෙන්ටිමීටර් 5 සිට 15 දක්වා දිග මාංශල, තරු හැඩැති ඵලයකි.","නිවර්තන හා අර්ධ නිවර්තන ප්‍රදේශ. හොඳින් ජලය බැස යන පසෙහි සහ පූර්ණ හිරු එළියෙහි වර්ධනය වේ."],
           ["සාමාන්‍යයෙන් නැවුම්ව අනුභව කරන, පළතුරු සලාදවලට යොදන, හෝ අලංකරණයක් ලෙස භාවිතා කරයි. යුෂ සාදන, ජෑම් බවට සකසන, හෝ රසවත් ආසියානු ආහාරවල පිසිනු ලැබේ.","විටමින් C, පොටෑසියම්, සහ ප්‍රතිඔක්සිකාරක බහුල වන අතර, ප්‍රතිශක්තිකරණ පද්ධතියට සහාය වන අතර ප්‍රති-ගිනි අවුලුවන ගුණාංග දරයි.","ගස විවිධ නිවර්තන කුරුල්ලන්ට හා ප්‍රයෝජනවත් කෘමීන්ට ආහාර හා වාසස්ථානය සපයන අතර, ප්‍රාදේශීය ජෛව විවිධත්වයට දායක වේ."],
         ],
+        [
+          [],
+          ["මීටර් 12 සිට 20 දක්වා උසැති වේ.","සදාහරිත, ඒකාන්තර කොළ, සෙන්ටිමීටර් 10 සිට 30 දක්වා දිග, පත්‍රිකා 3 සිට 11 දක්වා සහිතව.","මිලිමීටර් 2.5 සිට 5 දක්වා ප්‍රමාණයේ කුඩා, පෙති රහිත, තැටි හැඩැති මල්. අතු අගින් ඍජුව නැගෙන පොකුරුවල හටගනී.","සෙන්ටිමීටර් 3 සිට 6 දක්වා දිග, වටකුරු හෝ ඕවලාකාර, තනි බීජයක් සහිත අෂ්ඨිඵලයකි. එහි රතු පැහැති (කලාතුරකින් තැඹිලි හෝ කහ) ලෙල්ල මෘදු, මාංශල කටුවලින් වැසී ඇත.","අධික ආර්ද්‍රතාවයක් සහ අධික වර්ෂාපතනයක් සහිත නිවර්තන පහත්බිම්. සාරවත්, ගැඹුරු, හොඳින් ජලය බැස යන පසෙහි හොඳින් වැඩේ."],
+          ["පැණිරස, යුෂ සහිත මදය බොහෝ විට නැවුම්ව අනුභව කරයි. එය ජෑම්, ජෙලි සෑදීමටත්, සිරප්වල බහා ටින් කිරීමටත් යොදා ගනී. බීජ තිත්ත වුවද, සමහර සංස්කෘතීන්වල ඒවා බැද අනුභව කරයි.","කොළ, පොතු සහ ඵලයේ ලෙල්ල උණ සහ පාචනය සඳහා ප්‍රතිකාර කිරීමටත්, සම නිරෝගීව තබා ගැනීමටත් සාම්ප්‍රදායික වෛද්‍ය ක්‍රමවල භාවිතා කර ඇත.","රඹුටන් ගස් විවිධ කුරුල්ලන්ට හා කෘමීන්ට ආහාර සපයමින් ප්‍රාදේශීය ජෛව විවිධත්වයට දායක වේ. අග්නිදිග ආසියාවේ කෘෂි-වන වගා පද්ධතිවලද ඒවා වැදගත් වේ."],
+        ],
       ],
       fruitItemTags: [
         [
@@ -901,6 +925,11 @@ const PLACEHOLDER_TRANSLATIONS: Partial<Record<Exclude<LanguageCode, "en">, Reco
           [],
           [],
           ["ස්වාභාවිකව රසකාරක එකතු කළ | මෘදු සහ නැවුම් | උසස් තත්ත්වය"],
+        ],
+        [
+          [],
+          [],
+          [],
         ],
         [
           [],
@@ -1401,7 +1430,7 @@ const PLACEHOLDER_TRANSLATIONS: Partial<Record<Exclude<LanguageCode, "en">, Reco
         "இலங்கையின் காலநிலை மற்ற இடங்களில் பொதுவாகக் காணப்படாத பரந்த அளவிலான பழங்களுக்கு ஏற்றது, அவற்றில் பல தேயிலை மற்றும் பிற தோட்ட பயிர்களுக்கு அருகிலேயே பயிரிடப்படுகின்றன. இங்கு வளர்க்கப்படும் ஒன்றை நெருக்கமாகப் பார்க்க கீழே ஒரு பழத்தைத் தேர்ந்தெடுக்கவும்.",
         "முழு விவரங்களைப் பார்க்க ஒரு பழத்தைத் தேர்ந்தெடுக்கவும்:",
       ],
-      fruitNames: ["டிராகன் ஃப்ரூட்","அன்னாசி","வேரளு (சிலோன் ஆலிவ்)","பப்பாளி","கொய்யா","நட்சத்திரப் பழம்"],
+      fruitNames: ["டிராகன் ஃப்ரூட்","அன்னாசி","வேரளு (சிலோன் ஆலிவ்)","பப்பாளி","கொய்யா","நட்சத்திரப் பழம்","இரம்புட்டான்"],
       fruitSectionHeadings: [
         ["டிராகன் ஃப்ரூட் செடி பற்றி","பண்புகள்","பயன்கள் மற்றும் நன்மைகள்"],
         ["அன்னாசி செடி பற்றி","பண்புகள்","பயன்கள் மற்றும் நன்மைகள்","அன்னாசி தேநீர் பொருட்கள்"],
@@ -1409,6 +1438,7 @@ const PLACEHOLDER_TRANSLATIONS: Partial<Record<Exclude<LanguageCode, "en">, Reco
         ["பப்பாளி மரம் பற்றி","பண்புகள்","பயன்கள் மற்றும் நன்மைகள்"],
         ["கொய்யா மரம் பற்றி","பண்புகள்","பயன்கள் மற்றும் நன்மைகள்"],
         ["நட்சத்திரப் பழ மரம் பற்றி","பண்புகள்","பயன்கள் மற்றும் நன்மைகள்"],
+        ["இரம்புட்டான் மரம் பற்றி","பண்புகள்","பயன்கள் மற்றும் நன்மைகள்"],
       ],
       fruitSectionBodies: [
         [
@@ -1441,6 +1471,11 @@ const PLACEHOLDER_TRANSLATIONS: Partial<Record<Exclude<LanguageCode, "en">, Reco
           "நட்சத்திரப் பழம், அறிவியல் பூர்வமாக Averrhoa carambola எனப்படும், வெப்பமண்டல தென்கிழக்கு ஆசியாவை பூர்வீகமாகக் கொண்ட மரமாகும், இப்போது இந்த தோட்டத்திலும் வளர்க்கப்படுகிறது. குறுக்காக வெட்டும்போது சரியான நட்சத்திர வடிவத்தை உருவாக்கும் அதன் தனித்துவமான விளிம்புகளால் இது பெயரிடப்பட்டுள்ளது. தோல் உட்பட முழு பழமும் உண்ணக்கூடியது, புளிப்பு முதல் இனிப்பு வரையிலான சுவையுடன் மொறுமொறுப்பான அமைப்பை வழங்குகிறது.",
           "மரத்தைப் பற்றிய ஒரு சுருக்கமான பார்வை:",
           "நட்சத்திரப் பழத்தின் மதிப்பு அதன் தனித்துவமான வடிவத்தை தாண்டி விரிவடைகிறது:",
+        ],
+        [
+          "இரம்புட்டான், அறிவியல் பூர்வமாக Nephelium lappaceum எனப்படும், Sapindaceae குடும்பத்தைச் சேர்ந்த நடுத்தர அளவிலான வெப்பமண்டல மரமாகும். தென்கிழக்கு ஆசியாவை பூர்வீகமாகக் கொண்ட இது, இப்போது இந்த தோட்டத்திலும் வளர்க்கப்படுகிறது. லிச்சி, லாங்கன், புலாசன், மாமன்சில்லோ உள்ளிட்ட பல உண்ணக்கூடிய வெப்பமண்டல பழங்களுடன் இது நெருங்கிய தொடர்புடையது. 'இரம்புட்டான்' என்ற பெயர் 'முடி' என்று பொருள்படும் 'rambut' என்ற மலாய்-இந்தோனேசிய வார்த்தையிலிருந்து வந்தது. பழத்தை மூடியிருக்கும் முடி போன்ற முட்களே இந்தப் பெயருக்குக் காரணம். நன்கு பரவலான மழைப்பொழிவு கொண்ட வெப்பமான, ஈரப்பதமான காலநிலையில் இந்த மரம் நன்கு வளரும்.",
+          "மரத்தைப் பற்றிய ஒரு சுருக்கமான பார்வை:",
+          "இரம்புட்டானின் மதிப்பு அதன் கண்கவர் முடி போன்ற தோலைத் தாண்டி விரிவடைகிறது:",
         ],
       ],
       fruitItemHeadings: [
@@ -1475,6 +1510,11 @@ const PLACEHOLDER_TRANSLATIONS: Partial<Record<Exclude<LanguageCode, "en">, Reco
           ["உயரம்","இலைகள்","மலர்கள்","பழம்","வாழ்விடம்"],
           ["சமையல் பயன்கள்","ஆரோக்கிய நன்மைகள்","சூழலியல் முக்கியத்துவம்"],
         ],
+        [
+          [],
+          ["உயரம்","இலைகள்","மலர்கள்","பழம்","வாழ்விடம்"],
+          ["சமையல் பயன்கள்","மருத்துவ பண்புகள்","சூழலியல் முக்கியத்துவம்"],
+        ],
       ],
       fruitItemBodies: [
         [
@@ -1507,6 +1547,11 @@ const PLACEHOLDER_TRANSLATIONS: Partial<Record<Exclude<LanguageCode, "en">, Reco
           ["5 முதல் 12 மீட்டர் வரை உயரமுள்ளது.","கூட்டு இலைகள், 15 முதல் 30 செ.மீ நீளம், உணர்திறன் மிக்க சிற்றிலைகளுடன்.","கொத்துகளாக தாங்கப்படும் சிறிய, மணி வடிவ, இளஞ்சிவப்பு முதல் மங்கிய ஊதா நிற மலர்கள்.","முதிர்ந்தவுடன் மஞ்சளாக மாறும், 5 முதல் 15 செ.மீ நீளமுள்ள சதைப்பற்றுள்ள, நட்சத்திர வடிவ கனி.","வெப்பமண்டல மற்றும் துணை வெப்பமண்டல பகுதிகள். நன்கு வடிகட்டும் மண்ணிலும் முழு சூரிய ஒளியிலும் செழிக்கும்."],
           ["பொதுவாக புதியதாக உண்ணப்படுகிறது, பழ சாலட்களில் பயன்படுத்தப்படுகிறது, அல்லது அலங்காரமாக பயன்படுத்தப்படுகிறது. சாறாகவும், ஜாமாகவும், அல்லது சுவையான ஆசிய உணவுகளில் சமைக்கவும் பயன்படுகிறது.","வைட்டமின் C, பொட்டாசியம், மற்றும் ஆக்ஸிஜனேற்ற எதிர்ப்பான்கள் நிறைந்தது. நோய் எதிர்ப்பு அமைப்பை ஆதரிக்கிறது மற்றும் அழற்சி எதிர்ப்பு பண்புகளைக் கொண்டுள்ளது.","இந்த மரம் பல்வேறு வெப்பமண்டல பறவைகளுக்கும் நன்மை பயக்கும் பூச்சிகளுக்கும் உணவையும் வாழ்விடத்தையும் வழங்குகிறது, இது உள்ளூர் பல்லுயிர் பெருக்கத்திற்கு பங்களிக்கிறது."],
         ],
+        [
+          [],
+          ["12 முதல் 20 மீட்டர் வரை உயரமுள்ளது.","பசுமைமாறா, மாற்றடுக்கு இலைகள், 10 முதல் 30 செ.மீ நீளம், 3 முதல் 11 சிற்றிலைகளுடன்.","2.5 முதல் 5 மி.மீ அளவுள்ள சிறிய, இதழ்கள் இல்லாத, வட்டு வடிவ மலர்கள். கிளை நுனிகளில் நிமிர்ந்த கொத்துகளாகத் தோன்றும்.","3 முதல் 6 செ.மீ நீளமுள்ள, உருண்டை முதல் நீள்வட்ட வடிவ, ஒற்றை விதை கொண்ட கனி. அதன் சிவப்பு நிற (அரிதாக ஆரஞ்சு அல்லது மஞ்சள்) தோல் மென்மையான, சதைப்பற்றுள்ள முட்களால் மூடப்பட்டிருக்கும்.","அதிக ஈரப்பதமும் கணிசமான மழைப்பொழிவும் கொண்ட வெப்பமண்டல தாழ்நிலங்கள். வளமான, ஆழமான, நன்கு வடிகட்டும் மண்ணில் செழிக்கும்."],
+          ["இனிப்பான, சாறு நிறைந்த சதைப்பகுதி பெரும்பாலும் புதியதாக உண்ணப்படுகிறது. ஜாம், ஜெல்லி தயாரிக்கவும், பாகில் இட்டு டின்களில் அடைக்கவும் பயன்படுகிறது. விதைகள் கசப்பானவை என்றாலும், சில கலாச்சாரங்களில் அவை வறுத்து உண்ணப்படுகின்றன.","இலைகள், மரப்பட்டை மற்றும் பழத்தின் தோல் ஆகியவை காய்ச்சல், வயிற்றுப்போக்கு சிகிச்சைக்கும் சரும ஆரோக்கியத்தைப் பேணவும் பாரம்பரிய மருத்துவத்தில் பயன்படுத்தப்பட்டுள்ளன.","இரம்புட்டான் மரங்கள் பல்வேறு பறவைகளுக்கும் பூச்சிகளுக்கும் உணவளித்து உள்ளூர் பல்லுயிர் பெருக்கத்திற்கு பங்களிக்கின்றன. தென்கிழக்கு ஆசியாவின் வேளாண் காடு வளர்ப்பு முறைகளிலும் அவை முக்கியமானவை."],
+        ],
       ],
       fruitItemTags: [
         [
@@ -1519,6 +1564,11 @@ const PLACEHOLDER_TRANSLATIONS: Partial<Record<Exclude<LanguageCode, "en">, Reco
           [],
           [],
           ["இயற்கையாக சுவை சேர்க்கப்பட்டது | மென்மையானது & புத்துணர்ச்சியானது | உயர்தர தரம்"],
+        ],
+        [
+          [],
+          [],
+          [],
         ],
         [
           [],
@@ -2019,7 +2069,7 @@ const PLACEHOLDER_TRANSLATIONS: Partial<Record<Exclude<LanguageCode, "en">, Reco
         "Il clima dello Sri Lanka favorisce un'ampia varietà di frutti poco comuni altrove, molti dei quali coltivati proprio accanto al tè e ad altre colture della tenuta. Scegli un frutto qui sotto per scoprirne di più su uno coltivato qui.",
         "Seleziona un frutto per vederne tutti i dettagli:",
       ],
-      fruitNames: ["Frutto del Drago","Ananas","Olivo di Ceylon (Weralu)","Papaya","Guava","Carambola"],
+      fruitNames: ["Frutto del Drago","Ananas","Olivo di Ceylon (Weralu)","Papaya","Guava","Carambola","Rambutan"],
       fruitSectionHeadings: [
         ["Il Frutto del Drago","Caratteristiche","Usi e Benefici"],
         ["La Pianta dell'Ananas","Caratteristiche","Usi e Benefici","Prodotti al Tè all'Ananas"],
@@ -2027,6 +2077,7 @@ const PLACEHOLDER_TRANSLATIONS: Partial<Record<Exclude<LanguageCode, "en">, Reco
         ["L'Albero della Papaya","Caratteristiche","Usi e Benefici"],
         ["L'Albero del Guava","Caratteristiche","Usi e Benefici"],
         ["L'Albero della Carambola","Caratteristiche","Usi e Benefici"],
+        ["L'Albero del Rambutan","Caratteristiche","Usi e Benefici"],
       ],
       fruitSectionBodies: [
         [
@@ -2059,6 +2110,11 @@ const PLACEHOLDER_TRANSLATIONS: Partial<Record<Exclude<LanguageCode, "en">, Reco
           "Averrhoa carambola, la carambola, o frutto stella, è un albero originario del Sud-est asiatico tropicale, coltivato ora anche qui in tenuta. Prende il nome dalle sue caratteristiche costolature, che creano una perfetta forma a stella quando il frutto viene tagliato trasversalmente. L'intero frutto è commestibile, buccia compresa, e offre una consistenza croccante con un sapore che va dall'aspro al dolce.",
           "Uno sguardo rapido all'albero stesso:",
           "Il valore della carambola va ben oltre la sua forma caratteristica:",
+        ],
+        [
+          "Nephelium lappaceum, il rambutan, è un albero tropicale di medie dimensioni della famiglia delle Sapindaceae, originario del Sud-est asiatico e coltivato ora anche qui in tenuta. È strettamente imparentato con diversi altri frutti tropicali commestibili, tra cui il litchi, il longan, il pulasan e il mamoncillo. Il nome deriva dalla parola malese-indonesiana 'rambut', che significa 'capelli', per le numerose spine simili a peli che ricoprono il frutto. L'albero cresce bene nei climi caldi e umidi con piogge ben distribuite.",
+          "Uno sguardo rapido all'albero stesso:",
+          "Il valore del rambutan va ben oltre la sua caratteristica buccia pelosa:",
         ],
       ],
       fruitItemHeadings: [
@@ -2093,6 +2149,11 @@ const PLACEHOLDER_TRANSLATIONS: Partial<Record<Exclude<LanguageCode, "en">, Reco
           ["Altezza","Foglie","Fiori","Frutto","Habitat"],
           ["Usi Culinari","Benefici per la Salute","Importanza Ecologica"],
         ],
+        [
+          [],
+          ["Altezza","Foglie","Fiori","Frutto","Habitat"],
+          ["Usi Culinari","Proprietà Medicinali","Importanza Ecologica"],
+        ],
       ],
       fruitItemBodies: [
         [
@@ -2125,6 +2186,11 @@ const PLACEHOLDER_TRANSLATIONS: Partial<Record<Exclude<LanguageCode, "en">, Reco
           ["Alta 5-12 metri.","Foglie composte, lunghe 15-30 centimetri, con foglioline sensibili.","Fiori piccoli, a forma di campana, dal rosa al lilla, riuniti in grappoli.","Una drupa carnosa a forma di stella, lunga 5-15 centimetri, che diventa gialla a maturazione.","Regioni tropicali e subtropicali. Prospera in terreno ben drenato e pieno sole."],
           ["Comunemente mangiata fresca, usata in insalate di frutta, o come guarnizione. Anche spremuta, trasformata in marmellate, o cucinata in piatti asiatici salati.","Ricca di vitamina C, potassio, e antiossidanti. Sostiene il sistema immunitario e possiede proprietà antinfiammatorie.","L'albero fornisce cibo e habitat a vari uccelli tropicali e insetti benefici, contribuendo alla biodiversità locale."],
         ],
+        [
+          [],
+          ["Alto 12-20 metri.","Foglie sempreverdi, alterne, lunghe 10-30 centimetri, con 3-11 foglioline.","Fiori piccoli, senza petali, a forma di disco, di 2,5-5 millimetri, riuniti in pannocchie erette all'apice dei rami.","Una drupa da rotonda a ovale con un solo seme, lunga 3-6 centimetri. La buccia rossastra (raramente arancione o gialla) è ricoperta di spine morbide e carnose.","Pianure tropicali con elevata umidità e piogge abbondanti. Prospera in terreni ricchi, profondi e ben drenati."],
+          ["La polpa dolce e succosa si mangia soprattutto fresca. Si usa anche per marmellate e gelatine, o si conserva sciroppata in scatola. I semi, pur amari, in alcune culture vengono talvolta tostati e mangiati.","Foglie, corteccia e buccia del frutto sono state usate nella medicina tradizionale per curare febbri e diarrea e per mantenere la pelle sana.","Gli alberi di rambutan sostengono la biodiversità locale, fornendo cibo a vari uccelli e insetti. Sono anche importanti nei sistemi agroforestali del Sud-est asiatico."],
+        ],
       ],
       fruitItemTags: [
         [
@@ -2137,6 +2203,11 @@ const PLACEHOLDER_TRANSLATIONS: Partial<Record<Exclude<LanguageCode, "en">, Reco
           [],
           [],
           ["Aromatizzato Naturalmente | Morbido e Rinfrescante | Qualità Premium"],
+        ],
+        [
+          [],
+          [],
+          [],
         ],
         [
           [],
@@ -2637,7 +2708,7 @@ const PLACEHOLDER_TRANSLATIONS: Partial<Record<Exclude<LanguageCode, "en">, Reco
         "يدعم مناخ سريلانكا مجموعة واسعة من الفواكه غير الشائعة في أماكن أخرى، ويُزرع الكثير منها إلى جانب الشاي ومحاصيل المزرعة الأخرى مباشرة. اختر فاكهة أدناه لتلقي نظرة أقرب على واحدة تُزرع هنا.",
         "اختر فاكهة لعرض تفاصيلها الكاملة:",
       ],
-      fruitNames: ["فاكهة التنين","الأناناس","زيتون سيلان (ويرالو)","البابايا","الجوافة","الكرمبولا (فاكهة النجمة)"],
+      fruitNames: ["فاكهة التنين","الأناناس","زيتون سيلان (ويرالو)","البابايا","الجوافة","الكرمبولا (فاكهة النجمة)","الرامبوتان"],
       fruitSectionHeadings: [
         ["عن نبات فاكهة التنين","الخصائص","الاستخدامات والفوائد"],
         ["عن نبات الأناناس","الخصائص","الاستخدامات والفوائد","منتجات شاي الأناناس"],
@@ -2645,6 +2716,7 @@ const PLACEHOLDER_TRANSLATIONS: Partial<Record<Exclude<LanguageCode, "en">, Reco
         ["عن شجرة البابايا","الخصائص","الاستخدامات والفوائد"],
         ["عن شجرة الجوافة","الخصائص","الاستخدامات والفوائد"],
         ["عن شجرة فاكهة النجمة","الخصائص","الاستخدامات والفوائد"],
+        ["عن شجرة الرامبوتان","الخصائص","الاستخدامات والفوائد"],
       ],
       fruitSectionBodies: [
         [
@@ -2677,6 +2749,11 @@ const PLACEHOLDER_TRANSLATIONS: Partial<Record<Exclude<LanguageCode, "en">, Reco
           "الكرمبولا (Averrhoa carambola)، المعروفة أيضًا باسم فاكهة النجمة، هي شجرة موطنها الأصلي جنوب شرق آسيا الاستوائي، وتُزرع الآن هنا في المزرعة أيضًا. سُمّيت بذلك بسبب حوافها المميزة، التي تُشكّل نجمة مثالية عند تقطيع الثمرة بشكل عرضي. الثمرة بأكملها صالحة للأكل، بما في ذلك القشرة، وتقدم قوامًا مقرمشًا بمذاق يتراوح بين الحامض والحلو.",
           "نظرة سريعة على الشجرة نفسها:",
           "تتجاوز قيمة فاكهة النجمة شكلها المميز بكثير:",
+        ],
+        [
+          "الرامبوتان (Nephelium lappaceum) شجرة استوائية متوسطة الحجم من الفصيلة الصابونية (Sapindaceae)، موطنها الأصلي جنوب شرق آسيا، وتُزرع الآن هنا في المزرعة أيضًا. ترتبط ارتباطًا وثيقًا بعدة فواكه استوائية أخرى صالحة للأكل، منها الليتشي واللونجان والبولاسان والمامونسيلو. اشتُق اسمها من الكلمة الماليزية الإندونيسية 'rambut' التي تعني 'الشعر'، نسبةً إلى الأشواك الشبيهة بالشعر التي تغطي الثمرة. تنمو الشجرة جيدًا في المناخات الدافئة والرطبة ذات الأمطار الموزعة جيدًا.",
+          "نظرة سريعة على الشجرة نفسها:",
+          "تتجاوز قيمة الرامبوتان قشرتها المشعرة المميزة بكثير:",
         ],
       ],
       fruitItemHeadings: [
@@ -2711,6 +2788,11 @@ const PLACEHOLDER_TRANSLATIONS: Partial<Record<Exclude<LanguageCode, "en">, Reco
           ["الارتفاع","الأوراق","الأزهار","الثمرة","الموطن"],
           ["الاستخدامات الطهوية","الفوائد الصحية","الأهمية البيئية"],
         ],
+        [
+          [],
+          ["الارتفاع","الأوراق","الأزهار","الثمرة","الموطن"],
+          ["الاستخدامات الطهوية","الخصائص الطبية","الأهمية البيئية"],
+        ],
       ],
       fruitItemBodies: [
         [
@@ -2743,6 +2825,11 @@ const PLACEHOLDER_TRANSLATIONS: Partial<Record<Exclude<LanguageCode, "en">, Reco
           ["يتراوح ارتفاعها بين 5 و12 مترًا.","أوراق مركبة، طولها 15 إلى 30 سنتيمترًا، بوريقات حساسة.","أزهار صغيرة، جرسية الشكل، وردية إلى بنفسجية فاتحة، تنمو في عناقيد.","ثمرة لحمية نجمية الشكل، طولها 5 إلى 15 سنتيمترًا، تتحول إلى اللون الأصفر عند النضج.","المناطق الاستوائية وشبه الاستوائية. تزدهر في التربة جيدة التصريف وأشعة الشمس الكاملة."],
           ["تؤكل عادة طازجة، وتُستخدم في سلطات الفاكهة، أو كزينة. كما تُعصر، أو تُصنع منها المربى، أو تُطهى في أطباق آسيوية مالحة.","غنية بفيتامين C والبوتاسيوم ومضادات الأكسدة. تدعم جهاز المناعة وتحمل خصائص مضادة للالتهابات.","توفر الشجرة الغذاء والموطن لمختلف الطيور الاستوائية والحشرات النافعة، مما يسهم في التنوع البيولوجي المحلي."],
         ],
+        [
+          [],
+          ["يتراوح ارتفاعها بين 12 و20 مترًا.","أوراق دائمة الخضرة، متبادلة، طولها 10 إلى 30 سنتيمترًا، بها 3 إلى 11 وريقة.","أزهار صغيرة بلا بتلات، قرصية الشكل، قطرها 2.5 إلى 5 مليمترات، تنمو في عناقيد قائمة عند أطراف الأغصان.","ثمرة حسلة مستديرة إلى بيضاوية ذات بذرة واحدة، طولها 3 إلى 6 سنتيمترات. قشرتها محمرة (ونادرًا برتقالية أو صفراء) ومغطاة بأشواك لحمية لينة.","الأراضي المنخفضة الاستوائية ذات الرطوبة العالية والأمطار الغزيرة. تزدهر في التربة الغنية العميقة جيدة التصريف."],
+          ["يؤكل اللب الحلو والعصيري طازجًا في الغالب. كما يُصنع منه المربى والهلام، أو يُعلّب في الشراب. البذور مُرّة، لكنها تُحمّص وتؤكل أحيانًا في بعض الثقافات.","استُخدمت الأوراق واللحاء وقشرة الثمرة في الطب التقليدي لعلاج الحمى والإسهال وللحفاظ على صحة البشرة.","تساهم أشجار الرامبوتان في التنوع البيولوجي المحلي، إذ توفر الغذاء لمختلف الطيور والحشرات. كما أنها مهمة في أنظمة الزراعة الحراجية في جنوب شرق آسيا."],
+        ],
       ],
       fruitItemTags: [
         [
@@ -2755,6 +2842,11 @@ const PLACEHOLDER_TRANSLATIONS: Partial<Record<Exclude<LanguageCode, "en">, Reco
           [],
           [],
           ["منكّه طبيعيًا | ناعم ومنعش | جودة ممتازة"],
+        ],
+        [
+          [],
+          [],
+          [],
         ],
         [
           [],
@@ -3255,7 +3347,7 @@ const PLACEHOLDER_TRANSLATIONS: Partial<Record<Exclude<LanguageCode, "en">, Reco
         "Климат Шри-Ланки благоприятствует широкому разнообразию фруктов, редко встречающихся в других местах, многие из которых выращиваются прямо рядом с чаем и другими плантационными культурами. Выберите фрукт ниже, чтобы поближе познакомиться с одним из тех, что выращивают здесь.",
         "Выберите фрукт, чтобы увидеть полную информацию о нём:",
       ],
-      fruitNames: ["Драконий фрукт","Ананас","Цейлонская олива (Вералу)","Папайя","Гуава","Карамбола (звёздный фрукт)"],
+      fruitNames: ["Драконий фрукт","Ананас","Цейлонская олива (Вералу)","Папайя","Гуава","Карамбола (звёздный фрукт)","Рамбутан"],
       fruitSectionHeadings: [
         ["О растении драконий фрукт","Характеристики","Применение и польза"],
         ["О растении ананас","Характеристики","Применение и польза","Ананасовые чайные продукты"],
@@ -3263,6 +3355,7 @@ const PLACEHOLDER_TRANSLATIONS: Partial<Record<Exclude<LanguageCode, "en">, Reco
         ["О дереве папайи","Характеристики","Применение и польза"],
         ["О дереве гуавы","Характеристики","Применение и польза"],
         ["О дереве карамболы","Характеристики","Применение и польза"],
+        ["О дереве рамбутана","Характеристики","Применение и польза"],
       ],
       fruitSectionBodies: [
         [
@@ -3295,6 +3388,11 @@ const PLACEHOLDER_TRANSLATIONS: Partial<Record<Exclude<LanguageCode, "en">, Reco
           "Averrhoa carambola, карамбола, также известная как звёздный фрукт, это дерево, родом из тропической Юго-Восточной Азии, теперь выращиваемое и здесь, в поместье. Названо так за характерные рёбра, образующие идеальную форму звезды при поперечном разрезе плода. Весь плод съедобен, включая кожицу, и обладает хрустящей текстурой со вкусом от терпкого до сладкого.",
           "Краткий обзор самого дерева:",
           "Ценность карамболы выходит далеко за рамки её характерной формы:",
+        ],
+        [
+          "Nephelium lappaceum, рамбутан, это тропическое дерево среднего размера из семейства сапиндовых (Sapindaceae), родом из Юго-Восточной Азии, теперь выращиваемое и здесь, в поместье. Оно близкий родственник нескольких других съедобных тропических фруктов, в том числе личи, лонгана, пуласана и мамончилло. Название происходит от малайско-индонезийского слова «rambut», что означает «волос», по многочисленным волосовидным шипам, покрывающим плод. Дерево хорошо растёт в тёплом влажном климате с равномерно распределёнными осадками.",
+          "Краткий обзор самого дерева:",
+          "Ценность рамбутана выходит далеко за рамки его необычной «волосатой» кожицы:",
         ],
       ],
       fruitItemHeadings: [
@@ -3329,6 +3427,11 @@ const PLACEHOLDER_TRANSLATIONS: Partial<Record<Exclude<LanguageCode, "en">, Reco
           ["Высота","Листья","Цветки","Плод","Среда обитания"],
           ["Кулинарное применение","Польза для здоровья","Экологическое значение"],
         ],
+        [
+          [],
+          ["Высота","Листья","Цветки","Плод","Среда обитания"],
+          ["Кулинарное применение","Лечебные свойства","Экологическое значение"],
+        ],
       ],
       fruitItemBodies: [
         [
@@ -3361,6 +3464,11 @@ const PLACEHOLDER_TRANSLATIONS: Partial<Record<Exclude<LanguageCode, "en">, Reco
           ["Высотой 5–12 метров.","Сложные листья, длиной 15–30 сантиметров, с чувствительными листочками.","Мелкие, колокольчатые, розовые до сиреневых цветки, собранные в кисти.","Мясистая, звездообразная костянка, длиной 5–15 сантиметров, желтеющая при созревании.","Тропические и субтропические регионы. Процветает на хорошо дренированной почве при полном солнце."],
           ["Обычно едят свежей, добавляют во фруктовые салаты или используют как украшение. Также отжимают сок, делают варенье или готовят в пикантных азиатских блюдах.","Богата витамином C, калием и антиоксидантами. Поддерживает иммунную систему и обладает противовоспалительными свойствами.","Дерево обеспечивает пищей и средой обитания различных тропических птиц и полезных насекомых, способствуя местному биоразнообразию."],
         ],
+        [
+          [],
+          ["Высотой 12–20 метров.","Вечнозелёные, очередные листья, длиной 10–30 сантиметров, с 3–11 листочками.","Мелкие безлепестковые дисковидные цветки размером 2,5–5 миллиметров, собранные в прямостоячие метёлки на концах ветвей.","Округлая или овальная односемянная костянка длиной 3–6 сантиметров. Её красноватая (редко оранжевая или жёлтая) кожица покрыта мягкими мясистыми шипами.","Тропические низменности с высокой влажностью и обильными осадками. Процветает на плодородных, глубоких, хорошо дренированных почвах."],
+          ["Сладкую сочную мякоть чаще всего едят свежей. Из неё также делают джемы и желе или консервируют в сиропе. Семена горькие, но в некоторых культурах их иногда обжаривают и едят.","Листья, кору и кожицу плодов использовали в народной медицине для лечения лихорадки и диареи, а также для здоровья кожи.","Деревья рамбутана поддерживают местное биоразнообразие, служа пищей для различных птиц и насекомых. Они также важны в агролесоводческих системах Юго-Восточной Азии."],
+        ],
       ],
       fruitItemTags: [
         [
@@ -3373,6 +3481,11 @@ const PLACEHOLDER_TRANSLATIONS: Partial<Record<Exclude<LanguageCode, "en">, Reco
           [],
           [],
           ["С натуральным ароматом | Мягкий и освежающий | Премиальное качество"],
+        ],
+        [
+          [],
+          [],
+          [],
         ],
         [
           [],
@@ -3873,7 +3986,7 @@ const PLACEHOLDER_TRANSLATIONS: Partial<Record<Exclude<LanguageCode, "en">, Reco
         "Das Klima Sri Lankas begünstigt eine breite Palette an Früchten, die anderswo selten zu finden sind, viele davon direkt neben Tee und anderen Plantagenkulturen angebaut. Wählen Sie unten eine Frucht aus, um sich eine hier angebaute genauer anzusehen.",
         "Wählen Sie eine Frucht aus, um alle Details dazu zu sehen:",
       ],
-      fruitNames: ["Drachenfrucht","Ananas","Ceylon-Olive (Weralu)","Papaya","Guave","Sternfrucht"],
+      fruitNames: ["Drachenfrucht","Ananas","Ceylon-Olive (Weralu)","Papaya","Guave","Sternfrucht","Rambutan"],
       fruitSectionHeadings: [
         ["Über die Drachenfrucht-Pflanze","Merkmale","Verwendung und Vorteile"],
         ["Über die Ananas-Pflanze","Merkmale","Verwendung und Vorteile","Ananas-Teeprodukte"],
@@ -3881,6 +3994,7 @@ const PLACEHOLDER_TRANSLATIONS: Partial<Record<Exclude<LanguageCode, "en">, Reco
         ["Über den Papaya-Baum","Merkmale","Verwendung und Vorteile"],
         ["Über den Guaven-Baum","Merkmale","Verwendung und Vorteile"],
         ["Über den Sternfrucht-Baum","Merkmale","Verwendung und Vorteile"],
+        ["Über den Rambutan-Baum","Merkmale","Verwendung und Vorteile"],
       ],
       fruitSectionBodies: [
         [
@@ -3913,6 +4027,11 @@ const PLACEHOLDER_TRANSLATIONS: Partial<Record<Exclude<LanguageCode, "en">, Reco
           "Averrhoa carambola, die Sternfrucht, auch Karambole genannt, ist ein Baum, der ursprünglich aus dem tropischen Südostasien stammt und heute auch hier auf dem Anwesen angebaut wird. Sie ist nach ihren markanten Rippen benannt, die beim Querschneiden der Frucht eine perfekte Sternform ergeben. Die gesamte Frucht ist essbar, einschließlich der Schale, und bietet eine knackige Textur mit einem Geschmack von herb bis süß.",
           "Ein kurzer Blick auf den Baum selbst:",
           "Der Wert der Sternfrucht geht weit über ihre markante Form hinaus:",
+        ],
+        [
+          "Nephelium lappaceum, die Rambutan, ist ein mittelgroßer tropischer Baum aus der Familie der Seifenbaumgewächse (Sapindaceae). Er stammt ursprünglich aus Südostasien und wird heute auch hier auf dem Anwesen angebaut. Er ist eng mit mehreren anderen essbaren tropischen Früchten verwandt, darunter Litschi, Longan, Pulasan und Mamoncillo. Der Name leitet sich vom malaiisch-indonesischen Wort 'rambut' für 'Haar' ab, nach den vielen haarartigen Stacheln, die die Frucht bedecken. Der Baum gedeiht gut in warmem, feuchtem Klima mit gleichmäßig verteilten Niederschlägen.",
+          "Ein kurzer Blick auf den Baum selbst:",
+          "Der Wert der Rambutan geht weit über ihre auffällige behaarte Schale hinaus:",
         ],
       ],
       fruitItemHeadings: [
@@ -3947,6 +4066,11 @@ const PLACEHOLDER_TRANSLATIONS: Partial<Record<Exclude<LanguageCode, "en">, Reco
           ["Höhe","Blätter","Blüten","Frucht","Lebensraum"],
           ["Kulinarische Verwendung","Gesundheitliche Vorteile","Ökologische Bedeutung"],
         ],
+        [
+          [],
+          ["Höhe","Blätter","Blüten","Frucht","Lebensraum"],
+          ["Kulinarische Verwendung","Medizinische Eigenschaften","Ökologische Bedeutung"],
+        ],
       ],
       fruitItemBodies: [
         [
@@ -3979,6 +4103,11 @@ const PLACEHOLDER_TRANSLATIONS: Partial<Record<Exclude<LanguageCode, "en">, Reco
           ["5 bis 12 Meter hoch.","Zusammengesetzte Blätter, 15 bis 30 Zentimeter lang, mit empfindlichen Fiederblättchen.","Kleine, glockenförmige, rosa bis fliederfarbene Blüten in Büscheln.","Eine fleischige, sternförmige Steinfrucht, 5 bis 15 Zentimeter lang, die bei Reife gelb wird.","Tropische und subtropische Regionen. Gedeiht in gut durchlässigem Boden bei voller Sonne."],
           ["Wird meist frisch gegessen, in Obstsalaten verwendet oder als Garnitur. Auch gepresst, zu Marmelade verarbeitet oder in herzhaften asiatischen Gerichten gekocht.","Reich an Vitamin C, Kalium und Antioxidantien. Unterstützt das Immunsystem und besitzt entzündungshemmende Eigenschaften.","Der Baum bietet Nahrung und Lebensraum für verschiedene tropische Vögel und nützliche Insekten und trägt so zur lokalen Biodiversität bei."],
         ],
+        [
+          [],
+          ["12 bis 20 Meter hoch.","Immergrüne, wechselständige Blätter, 10 bis 30 Zentimeter lang, mit 3 bis 11 Fiederblättchen.","Kleine, kronblattlose, scheibenförmige Blüten von 2,5 bis 5 Millimetern, in aufrechten Rispen an den Zweigspitzen.","Eine runde bis ovale, einsamige Steinfrucht, 3 bis 6 Zentimeter lang. Ihre rötliche (selten orange oder gelbe) Schale ist mit weichen, fleischigen Stacheln bedeckt.","Tropisches Tiefland mit hoher Luftfeuchtigkeit und reichlich Niederschlag. Gedeiht in nährstoffreichen, tiefen, gut durchlässigen Böden."],
+          ["Das süße, saftige Fruchtfleisch wird meist frisch gegessen. Es wird auch zu Marmelade und Gelee verarbeitet oder in Sirup eingemacht. Die Samen sind bitter, werden aber in manchen Kulturen geröstet und gegessen.","Blätter, Rinde und Fruchtschale wurden in der traditionellen Medizin gegen Fieber und Durchfall sowie für eine gesunde Haut verwendet.","Rambutan-Bäume fördern die lokale Artenvielfalt und bieten verschiedenen Vögeln und Insekten Nahrung. In Agroforstsystemen Südostasiens spielen sie zudem eine wichtige Rolle."],
+        ],
       ],
       fruitItemTags: [
         [
@@ -3991,6 +4120,11 @@ const PLACEHOLDER_TRANSLATIONS: Partial<Record<Exclude<LanguageCode, "en">, Reco
           [],
           [],
           ["Natürlich Aromatisiert | Sanft & Erfrischend | Premium-Qualität"],
+        ],
+        [
+          [],
+          [],
+          [],
         ],
         [
           [],
@@ -4491,7 +4625,7 @@ const PLACEHOLDER_TRANSLATIONS: Partial<Record<Exclude<LanguageCode, "en">, Reco
         "El clima de Sri Lanka favorece una amplia variedad de frutas poco comunes en otros lugares, muchas de ellas cultivadas justo junto al té y otros cultivos de la finca. Elige una fruta a continuación para ver más de cerca una de las que se cultivan aquí.",
         "Selecciona una fruta para ver todos sus detalles:",
       ],
-      fruitNames: ["Fruta del Dragón","Piña","Aceituna de Ceilán (Weralu)","Papaya","Guayaba","Carambola"],
+      fruitNames: ["Fruta del Dragón","Piña","Aceituna de Ceilán (Weralu)","Papaya","Guayaba","Carambola","Rambután"],
       fruitSectionHeadings: [
         ["Sobre la Planta de la Fruta del Dragón","Características","Usos y Beneficios"],
         ["Sobre la Planta de Piña","Características","Usos y Beneficios","Productos de Té de Piña"],
@@ -4499,6 +4633,7 @@ const PLACEHOLDER_TRANSLATIONS: Partial<Record<Exclude<LanguageCode, "en">, Reco
         ["Sobre el Árbol de Papaya","Características","Usos y Beneficios"],
         ["Sobre el Árbol de Guayaba","Características","Usos y Beneficios"],
         ["Sobre el Árbol de Carambola","Características","Usos y Beneficios"],
+        ["Sobre el Árbol de Rambután","Características","Usos y Beneficios"],
       ],
       fruitSectionBodies: [
         [
@@ -4531,6 +4666,11 @@ const PLACEHOLDER_TRANSLATIONS: Partial<Record<Exclude<LanguageCode, "en">, Reco
           "Averrhoa carambola, la carambola, también conocida como fruta estrella, es un árbol originario del sudeste asiático tropical, cultivado ahora también aquí en la finca. Recibe su nombre por sus distintivas crestas, que forman una estrella perfecta cuando la fruta se corta transversalmente. Toda la fruta es comestible, incluida la piel, y ofrece una textura crujiente con un sabor que va de ácido a dulce.",
           "Una mirada rápida al árbol en sí:",
           "El valor de la carambola va mucho más allá de su forma distintiva:",
+        ],
+        [
+          "Nephelium lappaceum, el rambután, es un árbol tropical de tamaño mediano de la familia Sapindaceae, originario del sudeste asiático y cultivado ahora también aquí en la finca. Está estrechamente emparentado con varias otras frutas tropicales comestibles, como el lichi, el longan, el pulasán y el mamoncillo. Su nombre viene de la palabra malayo-indonesia 'rambut', que significa 'pelo', por las numerosas espinas parecidas a pelos que cubren la fruta. El árbol crece bien en climas cálidos y húmedos con lluvias bien distribuidas.",
+          "Una mirada rápida al árbol en sí:",
+          "El valor del rambután va mucho más allá de su llamativa piel peluda:",
         ],
       ],
       fruitItemHeadings: [
@@ -4565,6 +4705,11 @@ const PLACEHOLDER_TRANSLATIONS: Partial<Record<Exclude<LanguageCode, "en">, Reco
           ["Altura","Hojas","Flores","Fruto","Hábitat"],
           ["Usos Culinarios","Beneficios para la Salud","Importancia Ecológica"],
         ],
+        [
+          [],
+          ["Altura","Hojas","Flores","Fruto","Hábitat"],
+          ["Usos Culinarios","Propiedades Medicinales","Importancia Ecológica"],
+        ],
       ],
       fruitItemBodies: [
         [
@@ -4597,6 +4742,11 @@ const PLACEHOLDER_TRANSLATIONS: Partial<Record<Exclude<LanguageCode, "en">, Reco
           ["De 5 a 12 metros de altura.","Hojas compuestas, de 15 a 30 centímetros de largo, con folíolos sensibles.","Flores pequeñas, en forma de campana, de color rosa a lila, agrupadas en racimos.","Una drupa carnosa en forma de estrella, de 5 a 15 centímetros de largo, que se vuelve amarilla al madurar.","Regiones tropicales y subtropicales. Prospera en suelo bien drenado y pleno sol."],
           ["Se come comúnmente fresca, se usa en ensaladas de frutas, o como adorno. También se exprime, se convierte en mermeladas, o se cocina en platos asiáticos salados.","Rica en vitamina C, potasio, y antioxidantes. Favorece el sistema inmunológico y tiene propiedades antiinflamatorias.","El árbol proporciona alimento y hábitat a diversas aves tropicales e insectos beneficiosos, contribuyendo a la biodiversidad local."],
         ],
+        [
+          [],
+          ["De 12 a 20 metros de altura.","Hojas perennes, alternas, de 10 a 30 centímetros de largo, con 3 a 11 folíolos.","Flores pequeñas, sin pétalos y en forma de disco, de 2,5 a 5 milímetros, agrupadas en panículas erectas en las puntas de las ramas.","Una drupa redonda u ovalada de una sola semilla, de 3 a 6 centímetros de largo. Su piel rojiza (rara vez naranja o amarilla) está cubierta de espinas blandas y carnosas.","Tierras bajas tropicales con alta humedad y lluvias abundantes. Prospera en suelos ricos, profundos y bien drenados."],
+          ["La pulpa dulce y jugosa se come sobre todo fresca. También se usa en mermeladas y jaleas, o se envasa en almíbar. Las semillas son amargas, pero en algunas culturas a veces se tuestan y se comen.","Las hojas, la corteza y la piel del fruto se han usado en la medicina tradicional para tratar fiebres y diarrea, y para mantener la piel sana.","Los árboles de rambután favorecen la biodiversidad local, ya que dan alimento a diversas aves e insectos. También son importantes en los sistemas agroforestales del sudeste asiático."],
+        ],
       ],
       fruitItemTags: [
         [
@@ -4609,6 +4759,11 @@ const PLACEHOLDER_TRANSLATIONS: Partial<Record<Exclude<LanguageCode, "en">, Reco
           [],
           [],
           ["Saborizado Naturalmente | Suave y Refrescante | Calidad Premium"],
+        ],
+        [
+          [],
+          [],
+          [],
         ],
         [
           [],
@@ -5109,7 +5264,7 @@ const PLACEHOLDER_TRANSLATIONS: Partial<Record<Exclude<LanguageCode, "en">, Reco
         "Le climat du Sri Lanka favorise une large variété de fruits peu courants ailleurs, dont beaucoup sont cultivés juste à côté du thé et d'autres cultures de la plantation. Choisissez un fruit ci-dessous pour découvrir de plus près l'un de ceux cultivés ici.",
         "Sélectionnez un fruit pour voir tous ses détails :",
       ],
-      fruitNames: ["Fruit du Dragon","Ananas","Olivier de Ceylan (Weralu)","Papaye","Goyave","Carambole"],
+      fruitNames: ["Fruit du Dragon","Ananas","Olivier de Ceylan (Weralu)","Papaye","Goyave","Carambole","Ramboutan"],
       fruitSectionHeadings: [
         ["À propos du Fruit du Dragon","Caractéristiques","Usages et Bienfaits"],
         ["À propos du Plant d'Ananas","Caractéristiques","Usages et Bienfaits","Produits de Thé à l'Ananas"],
@@ -5117,6 +5272,7 @@ const PLACEHOLDER_TRANSLATIONS: Partial<Record<Exclude<LanguageCode, "en">, Reco
         ["À propos du Papayer","Caractéristiques","Usages et Bienfaits"],
         ["À propos du Goyavier","Caractéristiques","Usages et Bienfaits"],
         ["À propos du Carambolier","Caractéristiques","Usages et Bienfaits"],
+        ["À propos du Ramboutanier","Caractéristiques","Usages et Bienfaits"],
       ],
       fruitSectionBodies: [
         [
@@ -5149,6 +5305,11 @@ const PLACEHOLDER_TRANSLATIONS: Partial<Record<Exclude<LanguageCode, "en">, Reco
           "Averrhoa carambola, la carambole, aussi appelée fruit étoile, est un arbre originaire d'Asie du Sud-Est tropicale, désormais cultivé ici aussi sur le domaine. Elle doit son nom à ses arêtes distinctives, qui forment une étoile parfaite lorsque le fruit est coupé transversalement. Le fruit entier est comestible, peau comprise, et offre une texture croquante avec une saveur allant de l'acidulé au sucré.",
           "Un rapide aperçu de l'arbre lui-même :",
           "La valeur de la carambole va bien au-delà de sa forme distinctive :",
+        ],
+        [
+          "Nephelium lappaceum, le ramboutan, est un arbre tropical de taille moyenne de la famille des Sapindacées, originaire d'Asie du Sud-Est et désormais cultivé ici aussi sur le domaine. Il est proche parent de plusieurs autres fruits tropicaux comestibles, dont le litchi, le longane, le pulasan et le mamoncillo. Son nom vient du mot malais-indonésien 'rambut', qui signifie 'cheveu', en raison des nombreuses épines semblables à des poils qui recouvrent le fruit. L'arbre pousse bien sous les climats chauds et humides aux pluies bien réparties.",
+          "Un rapide aperçu de l'arbre lui-même :",
+          "La valeur du ramboutan va bien au-delà de sa peau chevelue si particulière :",
         ],
       ],
       fruitItemHeadings: [
@@ -5183,6 +5344,11 @@ const PLACEHOLDER_TRANSLATIONS: Partial<Record<Exclude<LanguageCode, "en">, Reco
           ["Hauteur","Feuilles","Fleurs","Fruit","Habitat"],
           ["Usages Culinaires","Bienfaits pour la Santé","Importance Écologique"],
         ],
+        [
+          [],
+          ["Hauteur","Feuilles","Fleurs","Fruit","Habitat"],
+          ["Usages Culinaires","Propriétés Médicinales","Importance Écologique"],
+        ],
       ],
       fruitItemBodies: [
         [
@@ -5215,6 +5381,11 @@ const PLACEHOLDER_TRANSLATIONS: Partial<Record<Exclude<LanguageCode, "en">, Reco
           ["5 à 12 mètres de hauteur.","Feuilles composées, longues de 15 à 30 centimètres, aux folioles sensibles.","Petites fleurs en forme de cloche, roses à lilas, groupées en grappes.","Une drupe charnue en forme d'étoile, longue de 5 à 15 centimètres, qui jaunit à maturité.","Régions tropicales et subtropicales. Prospère dans un sol bien drainé en plein soleil."],
           ["Généralement mangée fraîche, utilisée dans les salades de fruits, ou comme garniture. Également pressée, transformée en confiture, ou cuisinée dans des plats asiatiques salés.","Riche en vitamine C, en potassium, et en antioxydants. Soutient le système immunitaire et possède des propriétés anti-inflammatoires.","L'arbre fournit nourriture et habitat à divers oiseaux tropicaux et insectes utiles, contribuant à la biodiversité locale."],
         ],
+        [
+          [],
+          ["12 à 20 mètres de hauteur.","Feuilles persistantes, alternes, longues de 10 à 30 centimètres, avec 3 à 11 folioles.","Petites fleurs sans pétales, en forme de disque, de 2,5 à 5 millimètres, groupées en panicules dressées au bout des rameaux.","Une drupe ronde à ovale à graine unique, longue de 3 à 6 centimètres. Sa peau rougeâtre (rarement orange ou jaune) est couverte d'épines charnues et souples.","Plaines tropicales à forte humidité et aux pluies abondantes. Prospère dans des sols riches, profonds et bien drainés."],
+          ["La chair sucrée et juteuse se mange surtout fraîche. Elle sert aussi à faire des confitures et des gelées, ou se conserve au sirop. Les graines sont amères, mais dans certaines cultures, on les fait parfois griller pour les manger.","Les feuilles, l'écorce et la peau du fruit ont été utilisées en médecine traditionnelle contre la fièvre et la diarrhée, et pour garder une peau saine.","Les ramboutaniers favorisent la biodiversité locale en nourrissant divers oiseaux et insectes. Ils occupent aussi une place importante dans les systèmes agroforestiers d'Asie du Sud-Est."],
+        ],
       ],
       fruitItemTags: [
         [
@@ -5227,6 +5398,11 @@ const PLACEHOLDER_TRANSLATIONS: Partial<Record<Exclude<LanguageCode, "en">, Reco
           [],
           [],
           ["Aromatisé Naturellement | Doux et Rafraîchissant | Qualité Premium"],
+        ],
+        [
+          [],
+          [],
+          [],
         ],
         [
           [],
@@ -5727,7 +5903,7 @@ const PLACEHOLDER_TRANSLATIONS: Partial<Record<Exclude<LanguageCode, "en">, Reco
         "斯里兰卡的气候孕育了种类繁多、其他地方少见的水果，其中许多就种植在茶树和其他庄园作物旁边。请从下方选择一种水果，近距离了解这里种植的一种水果。",
         "选择一种水果查看完整详情：",
       ],
-      fruitNames: ["火龙果","菠萝","锡兰橄榄（维拉鲁）","木瓜","番石榴","杨桃"],
+      fruitNames: ["火龙果","菠萝","锡兰橄榄（维拉鲁）","木瓜","番石榴","杨桃","红毛丹"],
       fruitSectionHeadings: [
         ["关于火龙果","特征","用途与益处"],
         ["关于菠萝植株","特征","用途与益处","菠萝茶产品"],
@@ -5735,6 +5911,7 @@ const PLACEHOLDER_TRANSLATIONS: Partial<Record<Exclude<LanguageCode, "en">, Reco
         ["关于木瓜树","特征","用途与益处"],
         ["关于番石榴树","特征","用途与益处"],
         ["关于杨桃树","特征","用途与益处"],
+        ["关于红毛丹树","特征","用途与益处"],
       ],
       fruitSectionBodies: [
         [
@@ -5767,6 +5944,11 @@ const PLACEHOLDER_TRANSLATIONS: Partial<Record<Exclude<LanguageCode, "en">, Reco
           "杨桃，学名Averrhoa carambola，是原产于东南亚热带地区的一种树木，如今在这座庄园也有种植。它因独特的棱角而得名，横切时会形成完美的星形。整个果实都可食用，包括果皮，口感爽脆，味道从酸到甜不等。",
           "简单了解一下这棵树：",
           "杨桃的价值远不止于它独特的外形：",
+        ],
+        [
+          "红毛丹，学名Nephelium lappaceum，是无患子科的一种中型热带乔木，原产于东南亚，如今在这座庄园也有种植。它与荔枝、龙眼、葡萄桑和曼密罗等几种可食用的热带水果亲缘关系密切。其名称源于马来-印度尼西亚语“rambut”，意为“头发”，指的是果实表面覆盖的众多毛状软刺。这种树在温暖湿润、降雨分布均匀的气候下生长良好。",
+          "简单了解一下这棵树：",
+          "红毛丹的价值远不止于它醒目的毛茸茸外皮：",
         ],
       ],
       fruitItemHeadings: [
@@ -5801,6 +5983,11 @@ const PLACEHOLDER_TRANSLATIONS: Partial<Record<Exclude<LanguageCode, "en">, Reco
           ["高度","叶片","花朵","果实","生境"],
           ["烹饪用途","健康益处","生态重要性"],
         ],
+        [
+          [],
+          ["高度","叶片","花朵","果实","生境"],
+          ["烹饪用途","药用价值","生态重要性"],
+        ],
       ],
       fruitItemBodies: [
         [
@@ -5833,6 +6020,11 @@ const PLACEHOLDER_TRANSLATIONS: Partial<Record<Exclude<LanguageCode, "en">, Reco
           ["高5到12米。","复叶，长15到30厘米，带有敏感的小叶。","小而呈铃铛状的花朵，粉红色至淡紫色，成簇生长。","肉质星形核果，长5到15厘米，成熟时变黄。","热带和亚热带地区；在排水良好的土壤和充足阳光下生长旺盛。"],
           ["通常生吃，用于水果沙拉，或作为装饰。也可榨汁、制成果酱，或用于烹制咸味亚洲菜肴。","富含维生素C、钾和抗氧化物质。有助于支持免疫系统，并具有抗炎特性。","这种树为各种热带鸟类和益虫提供食物和栖息地，为当地生物多样性做出贡献。"],
         ],
+        [
+          [],
+          ["高12到20米。","常绿互生叶，长10到30厘米，具3到11片小叶。","小而无花瓣的盘状花朵，直径2.5到5毫米，生于枝端直立的圆锥花序上。","圆形至椭圆形的单籽核果，长3到6厘米。红色（少数为橙色或黄色）的果皮上覆盖着柔软的肉质软刺。","湿度高、降雨充沛的热带低地。在肥沃、深厚、排水良好的土壤中生长茂盛。"],
+          ["甜美多汁的果肉最常直接鲜食。也可制成果酱和果冻，或做成糖水罐头。种子虽然味苦，但在某些文化中偶尔会烤熟后食用。","其叶子、树皮和果皮在传统医学中被用于治疗发烧和腹泻，以及保持皮肤健康。","红毛丹树为各种鸟类和昆虫提供食物，有助于当地的生物多样性。它们在东南亚的农林复合系统中也十分重要。"],
+        ],
       ],
       fruitItemTags: [
         [
@@ -5845,6 +6037,11 @@ const PLACEHOLDER_TRANSLATIONS: Partial<Record<Exclude<LanguageCode, "en">, Reco
           [],
           [],
           ["天然调味 | 顺滑清爽 | 优质精选"],
+        ],
+        [
+          [],
+          [],
+          [],
         ],
         [
           [],
@@ -6345,7 +6542,7 @@ const PLACEHOLDER_TRANSLATIONS: Partial<Record<Exclude<LanguageCode, "en">, Reco
         "スリランカの気候は、他の地域ではあまり見られない幅広い種類の果物を育みますが、その多くは茶などの農園作物のすぐそばで栽培されています。ここで栽培されている果物を詳しく見るには、以下から一つ選んでください。",
         "果物を選ぶと詳細が表示されます：",
       ],
-      fruitNames: ["ドラゴンフルーツ","パイナップル","セイロンオリーブ（ウェラル）","パパイヤ","グアバ","スターフルーツ"],
+      fruitNames: ["ドラゴンフルーツ","パイナップル","セイロンオリーブ（ウェラル）","パパイヤ","グアバ","スターフルーツ","ランブータン"],
       fruitSectionHeadings: [
         ["ドラゴンフルーツの植物について","特徴","用途と効能"],
         ["パイナップルの植物について","特徴","用途と効能","パイナップル茶製品"],
@@ -6353,6 +6550,7 @@ const PLACEHOLDER_TRANSLATIONS: Partial<Record<Exclude<LanguageCode, "en">, Reco
         ["パパイヤの木について","特徴","用途と効能"],
         ["グアバの木について","特徴","用途と効能"],
         ["スターフルーツの木について","特徴","用途と効能"],
+        ["ランブータンの木について","特徴","用途と効能"],
       ],
       fruitSectionBodies: [
         [
@@ -6385,6 +6583,11 @@ const PLACEHOLDER_TRANSLATIONS: Partial<Record<Exclude<LanguageCode, "en">, Reco
           "スターフルーツ、学名Averrhoa carambolaは、カランボラとも呼ばれ、熱帯東南アジア原産の木で、現在ではこの農園でも栽培されています。横に切ると完璧な星形になる独特の稜（りょう）にちなんで名付けられました。果実全体が皮を含めて食用可能で、酸味から甘味までさまざまな風味とシャキシャキした食感を持っています。",
           "この木についての簡単な紹介：",
           "スターフルーツの価値は、その独特の形状をはるかに超えています：",
+        ],
+        [
+          "ランブータン、学名Nephelium lappaceumは、ムクロジ科に属する中型の熱帯高木で、東南アジア原産ですが、現在ではこの農園でも栽培されています。ライチ、リュウガン、プラサン、マモンシロなど、いくつかの食用熱帯果実と近縁です。名前はマレー語・インドネシア語で「髪」を意味する「rambut」に由来し、果実を覆う毛のような多数の突起にちなんでいます。降水量が均等な温暖湿潤な気候でよく育ちます。",
+          "この木についての簡単な紹介：",
+          "ランブータンの価値は、その印象的な毛に覆われた果皮をはるかに超えています：",
         ],
       ],
       fruitItemHeadings: [
@@ -6419,6 +6622,11 @@ const PLACEHOLDER_TRANSLATIONS: Partial<Record<Exclude<LanguageCode, "en">, Reco
           ["高さ","葉","花","果実","生育環境"],
           ["料理での利用","健康効果","生態学的重要性"],
         ],
+        [
+          [],
+          ["高さ","葉","花","果実","生育環境"],
+          ["料理での利用","薬効","生態学的重要性"],
+        ],
       ],
       fruitItemBodies: [
         [
@@ -6451,6 +6659,11 @@ const PLACEHOLDER_TRANSLATIONS: Partial<Record<Exclude<LanguageCode, "en">, Reco
           ["高さ5〜12メートル。","複葉で、長さ15〜30センチメートル、繊細な小葉を持つ。","クラスター状に咲く、小さく鐘形のピンクから薄紫色の花。","熟すと黄色くなる、長さ5〜15センチメートルの肉厚な星形の核果。","熱帯および亜熱帯地域。水はけの良い土壌と十分な日照でよく育つ。"],
           ["一般的に生で食べられ、フルーツサラダに使われたり、飾り付けに使われたりします。ジュースにしたり、ジャムにしたり、アジアの塩味料理に調理されることもあります。","ビタミンC、カリウム、抗酸化物質が豊富で、免疫系を支え、抗炎症作用を持っています。","この木はさまざまな熱帯の鳥類や益虫に食料と生息地を提供し、地域の生物多様性に貢献しています。"],
         ],
+        [
+          [],
+          ["高さ12〜20メートル。","常緑で互生する葉で、長さ10〜30センチメートル、3〜11枚の小葉を持つ。","花弁のない円盤状の小さな花で、直径2.5〜5ミリメートル。枝先に直立する円錐花序をつける。","長さ3〜6センチメートルの、円形から楕円形の種子が1つの核果。赤色（まれにオレンジ色や黄色）の果皮は、柔らかく肉厚なとげに覆われている。","湿度が高く降水量の多い熱帯の低地。肥沃で深く、水はけの良い土壌でよく育つ。"],
+          ["甘くてジューシーな果肉は、生で食べるのが最も一般的です。ジャムやゼリーにしたり、シロップ漬けの缶詰にしたりもします。種子は苦いものの、一部の文化では煎って食べることもあります。","葉、樹皮、果皮は、伝統医学で発熱や下痢の治療、肌の健康維持に使われてきました。","ランブータンの木はさまざまな鳥や昆虫に食料を提供し、地域の生物多様性に貢献しています。東南アジアのアグロフォレストリー（森林農業）でも重要な役割を果たしています。"],
+        ],
       ],
       fruitItemTags: [
         [
@@ -6463,6 +6676,11 @@ const PLACEHOLDER_TRANSLATIONS: Partial<Record<Exclude<LanguageCode, "en">, Reco
           [],
           [],
           ["天然フレーバー | なめらかで爽やか | プレミアム品質"],
+        ],
+        [
+          [],
+          [],
+          [],
         ],
         [
           [],
