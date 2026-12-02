@@ -203,6 +203,16 @@ import starfruitTreeImg from "../assets/starfruit/starfruit-tree.jpg";
 import starfruitFlowerImg from "../assets/starfruit/starfruit-flower.jpg";
 import starfruitFruitImg from "../assets/starfruit/starfruit-fruit.webp";
 import starfruitHarvestImg from "../assets/starfruit/starfruit-harvest.webp";
+// Sourced from the factory's own rambutan microsite (rabutan-atf.netlify.app,
+// note the site's own spelling) — real photos of the estate's Nephelium
+// lappaceum crop. Of the site's ten gallery images, two carried third-party
+// marks (a tiled stock-photo watermark on the only flower close-up, and a
+// "Lokalpedia" logo on a full-tree shot) and were excluded; these four did
+// not. See the provenance note near the "unique-fruits" station below.
+import rambutanTreeImg from "../assets/rambutan/rambutan-tree.jpg";
+import rambutanBranchImg from "../assets/rambutan/rambutan-branch.webp";
+import rambutanFruitImg from "../assets/rambutan/rambutan-fruit.jpg";
+import rambutanHarvestImg from "../assets/rambutan/rambutan-harvest.webp";
 // Real, user-supplied photo of the estate's own TRI 2043 bushes in the
 // field, showing the cultivar's distinctive purple-red young shoot. See
 // the provenance note near the "organic-cultivation" station below.
@@ -1513,6 +1523,15 @@ import measuringRodToolImg from "../assets/cinnamon/tools/measuring-rod.jpg";
  * labelled "Health Benefits" rather than "Medicinal Properties" like the
  * other fruits — kept as-is since that's the source's own wording. No
  * factory tea product was mentioned, so it stays at three sections.
+ * A seventh fruit-gallery card, Rambutan, was added on 2026-12-02 from the
+ * factory's own rambutan microsite (rabutan-atf.netlify.app, the site's own
+ * spelling) — same template, same leftover "Weralu" alt-text artifact, and
+ * the same IPv6 issue worked around with forced IPv4 resolution. Of its ten
+ * gallery images, two were excluded for third-party marks (a tiled
+ * stock-photo watermark on the only flower close-up, a "Lokalpedia" logo on
+ * a full-tree shot). With no clean flower photo, the Characteristics
+ * section uses a fruit cluster hanging among the leaves instead. No factory
+ * tea product was mentioned, so it stays at three sections.
  * "organic-cultivation" was converted from the simple description/
  * keyPoints shape to a rich, single-section shape on 2026-09-04, so it
  * could carry a real photo the user took of the estate's own TRI 2043
@@ -2613,6 +2632,40 @@ export const STATIONS: Station[] = [
                   { heading: "Culinary Uses", body: "Commonly eaten fresh, used in fruit salads, or as a garnish; also juiced, made into jams, or cooked in savoury Asian dishes." },
                   { heading: "Health Benefits", body: "High in vitamin C, potassium, and antioxidants; supports the immune system and carries anti-inflammatory properties." },
                   { heading: "Ecological Importance", body: "The tree provides food and habitat for various tropical birds and beneficial insects, contributing to local biodiversity." },
+                ],
+              },
+            ],
+          },
+          {
+            id: "rambutan",
+            name: "Rambutan",
+            image: rambutanFruitImg,
+            sections: [
+              {
+                heading: "About the Rambutan Tree",
+                image: rambutanTreeImg,
+                body: "Nephelium lappaceum — the rambutan — is a medium-sized tropical tree in the Sapindaceae family, native to Southeast Asia and now grown here on the estate too. It's closely related to several other edible tropical fruits, including the lychee, longan, pulasan, and mamoncillo. Its name comes from the Malay-Indonesian word 'rambut', meaning 'hair', after the many hair-like spines covering the fruit. The tree grows well in warm, humid climates with well-distributed rainfall.",
+              },
+              {
+                heading: "Characteristics",
+                image: rambutanBranchImg,
+                body: "A quick look at the tree itself:",
+                items: [
+                  { heading: "Height", body: "12 to 20 metres tall." },
+                  { heading: "Leaves", body: "Evergreen, alternate leaves, 10 to 30 centimetres long, with 3 to 11 leaflets." },
+                  { heading: "Flowers", body: "Small, petal-less, disc-shaped flowers, 2.5 to 5 millimetres across, borne in upright clusters at the branch tips." },
+                  { heading: "Fruit", body: "A round to oval, single-seeded drupe, 3 to 6 centimetres long, with reddish (rarely orange or yellow) skin covered in soft, fleshy spines." },
+                  { heading: "Habitat", body: "Tropical lowlands with high humidity and heavy rainfall; thrives in rich, deep, well-drained soil." },
+                ],
+              },
+              {
+                heading: "Uses and Benefits",
+                image: [rambutanFruitImg, rambutanHarvestImg],
+                body: "Rambutan's value goes well beyond its striking hairy skin:",
+                items: [
+                  { heading: "Culinary Uses", body: "The sweet, juicy flesh is most often eaten fresh, and is also made into jams and jellies or canned in syrup; the seeds are bitter but are sometimes roasted and eaten in certain cultures." },
+                  { heading: "Medicinal Properties", body: "The leaves, bark, and fruit skin have been used in traditional medicine to treat fevers and diarrhoea and to keep skin healthy." },
+                  { heading: "Ecological Importance", body: "Rambutan trees support local biodiversity, providing food for various birds and insects, and are an important part of agroforestry systems across Southeast Asia." },
                 ],
               },
             ],
